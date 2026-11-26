@@ -1,4 +1,4 @@
-# LocalBeats – offline Spotify-style local music player
+# LocalBeats – offline Spotify-style local music player - CREATED WITH CLAUDE
 
 Kotlin + Jetpack Compose + Media3 + Room. No internet permission, no login.
 
