@@ -1,0 +1,4 @@
+#Wed Nov 25 23:20:13 CET 2026
+base.0=C\:\\Users\\Anyi\\Downloads\\LocalBeats\\LocalBeats\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

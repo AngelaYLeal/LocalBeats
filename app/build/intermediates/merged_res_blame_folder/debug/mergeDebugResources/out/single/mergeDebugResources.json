@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.localbeats.player.app-debug-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.localbeats.player.app-main-56:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.localbeats.player.app-debug-54:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.localbeats.player.app-main-56:/mipmap-anydpi/ic_launcher.xml"
+    }
+]

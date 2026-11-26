@@ -1,0 +1,4 @@
+com.localbeats.player.test.app-androidTest-0 C:\Users\Anyi\Downloads\LocalBeats\LocalBeats\app\build\generated\res\resValues\androidTest\debug
+com.localbeats.player.test.app-mergeDebugAndroidTestResources-1 C:\Users\Anyi\Downloads\LocalBeats\LocalBeats\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.localbeats.player.test.app-mergeDebugAndroidTestResources-2 C:\Users\Anyi\Downloads\LocalBeats\LocalBeats\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.localbeats.player.test.app-debugAndroidTest-3 C:\Users\Anyi\Downloads\LocalBeats\LocalBeats\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
